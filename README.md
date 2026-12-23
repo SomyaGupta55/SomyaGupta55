@@ -8,14 +8,6 @@
   <img src="gitbanner.png"/>
 </p>
 
-<h2 align="center">🏆 GitHub Trophies</h2>
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=SomyaGupta55&theme=tokyonight&no-frame=true&no-bg=true"
-       alt="GitHub Trophies"/>
-</p>
-
-
 - 🔭 I’m currently working on **end to end ML Pipeline Projects**
 - 🌱 I’m currently learning **Fundamentals of Gen AI**
 - 👯 I’m looking to collaborate on **AI-ML projects**
