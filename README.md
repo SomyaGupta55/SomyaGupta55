@@ -5,7 +5,7 @@
 <h3 align="center">A passionate Machine Learning Engineer from India</h3>
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=somyagupta55&label=Profile%20views&color=0e75b6&style=flat" alt="somyagupta55" />
+  <img src="C:\Users\Asus\Pictures\WhatsApp Image 2025-12-02 at 16.19.56_9f09dced.jpg" alt="somyagupta55" />
 </p>
 
 <p align="left">
