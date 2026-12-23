@@ -10,8 +10,8 @@
 
 <p align="left">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=SomyaGupta55" alt="SomyaGupta55" />
-  </a>
+    <img src="https://github-profile-trophy.vercel.app/?username=SomyaGupta55&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
+    </a>
 </p>
 
 - 🔭 I’m currently working on **end to end ML Pipeline Projects**
