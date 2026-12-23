@@ -5,7 +5,7 @@
 <h3 align="center">A passionate Machine Learning Engineer from India</h3>
 
 <p align="left">
-  <img src="gitbanner.png" alt="somyagupta55" />
+  <img src="gitbanner.png"/>
 </p>
 
 <p align="left">
