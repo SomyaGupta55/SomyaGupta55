@@ -1,7 +1,7 @@
 
 # Hi Techies!!
 
-<h1 align="center">I'm Somya Gupta</h1>
+<h1 align="center">I'm Somya Gupta😊</h1>
 <h3 align="center">A passionate Artificial Intelligence & Machine Learning Engineer from India</h3>
 
 <p align="left">
