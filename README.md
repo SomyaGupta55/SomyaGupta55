@@ -8,8 +8,11 @@
   <img src="gitbanner.png"/>
 </p>
 
+<h2 align="center">🏆 GitHub Trophies</h2>
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SomyaGupta55&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
+  <img src="https://github-trophies.vercel.app/?username=SomyaGupta55&theme=tokyonight&no-frame=true&no-bg=true"
+       alt="GitHub Trophies"/>
 </p>
 
 
