@@ -8,12 +8,10 @@
   <img src="gitbanner.png"/>
 </p>
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=SomyaGupta55&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
-    [![trophy](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
-    </a>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=SomyaGupta55&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
 </p>
+
 
 - 🔭 I’m currently working on **end to end ML Pipeline Projects**
 - 🌱 I’m currently learning **Fundamentals of Gen AI**
