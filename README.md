@@ -1,5 +1,9 @@
 # Somya Gupta
 
+<p align="center">
+  <img src="gitbanner.png" alt="Somya Gupta GitHub banner" width="100%" />
+</p>
+
 **AI/ML Engineer | Python Developer | Builder of data-driven systems**
 
 I build practical machine learning solutions, from data preparation and model development to dashboards and deployable applications.
@@ -20,6 +24,10 @@ I build practical machine learning solutions, from data preparation and model de
 | [Student Mental Health Prediction](https://github.com/SomyaGupta55/Student-Mental-Health-Prediction) | Predictive modeling for mental health insights using a complete web application |
 
 ## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,docker,postgres,git,linux,javascript,html,css,java,flask&perline=7" alt="Tech stack" />
+</p>
 
 **Languages:** Python, SQL, JavaScript, HTML, CSS, Java  
 **AI/ML:** TensorFlow, PyTorch, Scikit-learn, OpenCV, Pandas, NumPy  
