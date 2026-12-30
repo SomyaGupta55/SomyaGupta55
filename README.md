@@ -15,7 +15,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
   <a href="https://www.linkedin.com/in/somya-gupta-5a4o/" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Somya Gupta" height="30" width="40" />
+    <a href= "https://github.com/users/SomyaGupta55/achievements/yolo" , alt="Somya Gupta" height="30" width="40" />
   </a>
 </p>
 
