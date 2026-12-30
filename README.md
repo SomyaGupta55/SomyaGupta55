@@ -23,6 +23,17 @@ I build practical machine learning solutions, from data preparation and model de
 | [AI/ML Project Portfolio](https://github.com/SomyaGupta55/AI-ML-Project-Portfolio) | 15+ projects across ML, deep learning, NLP, computer vision, and predictive analytics |
 | [Student Mental Health Prediction](https://github.com/SomyaGupta55/Student-Mental-Health-Prediction) | Predictive modeling for mental health insights using a complete web application |
 
+## Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=SomyaGupta55&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Somya Gupta's GitHub trophies" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SomyaGupta55&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Somya Gupta's GitHub stats" />
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=SomyaGupta55&theme=tokyonight&hide_border=true" alt="Somya Gupta's contribution streak" />
+</p>
+
 ## Tech Stack
 
 <p align="center">
