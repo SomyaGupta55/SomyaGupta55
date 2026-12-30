@@ -1,4 +1,4 @@
-# Somya Gupta
+# Hi Techies!!
 
 <p align="center">
   <img src="gitbanner.png" alt="Somya Gupta GitHub banner" width="100%" />
