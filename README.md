@@ -12,11 +12,11 @@
 - 🌱 I’m currently learning **Fundamentals of Gen AI**
 - 👯 I’m looking to collaborate on **AI-ML projects**
 
-<h3 align="left">Connect with me:</h3>
+<!-- <h3 align="left">Connect with me:</h3>
 <p align="left">
   <a href="https://www.linkedin.com/in/somya-gupta-5a4o/">
     </a>
-</p>
+</p> -->
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
