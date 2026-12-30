@@ -86,13 +86,5 @@
 </p>
 
 <p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=somyagupta55&show_icons=true&locale=en&layout=compact" alt="somyagupta55" />
-</p>
-
-<p>
-  &nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=somyagupta55&show_icons=true&locale=en" alt="somyagupta55" />
-</p>
-
-<p>
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=somyagupta55&" alt="somyagupta55" />
 </p>
