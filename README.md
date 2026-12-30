@@ -14,7 +14,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="https://www.linkedin.com/in/somya-gupta-5a4o/" target="_blank" rel="noreferrer">
+  <a href="https://www.linkedin.com/in/somya-gupta-5a4o/">
     </a>
 </p>
 
